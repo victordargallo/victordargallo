@@ -11,4 +11,8 @@ unix-like systems
 
 victor@github:~$ uname -o
 Debian GNU/Linux
+
+victor@github:~$ translations --catalan
+GNOME translator and translators coordinator
+Tails translator and translators coordinator
 ```
