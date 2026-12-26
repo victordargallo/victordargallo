@@ -14,5 +14,6 @@ Debian GNU/Linux
 
 victor@github:~$ translations --catalan
 GNOME translator and translators coordinator
+GIMP translator and translators coordinator
 Tails translator and translators coordinator
 ```
